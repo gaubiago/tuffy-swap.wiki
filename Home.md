@@ -7,6 +7,9 @@ Welcome to the tuffy-swaps wiki!
 * [[Listings System]]
 * [[Graphics System]]
 
+# Daily Standups
+
+
 # Onboarding
 
 ## Quick Links
