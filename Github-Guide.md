@@ -1,12 +1,12 @@
-Git workflow
+# Git workflow
 main -> dev -> feat/bug -> dev -> main
 
-Feature branch
-system-acronym/feature-name
+## Feature branch
+feat/feature-name
 
-Bug Branch
+## Bug Branch
 bug/bug-name
 
-Other Branches
+## Other Branches
 dev
 main
