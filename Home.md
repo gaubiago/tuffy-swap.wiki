@@ -7,12 +7,12 @@ Welcome to the tuffy-swaps wiki!
 * [[Listings System]]
 * [[Graphics System]]
 
-* [[Daily Standups]]
 
 # Onboarding
 
-## Quick Links
+# Quick Links
 
+* [[Daily Standups]]
 
 # Info
 Docker Hub -> https://hub.docker.com/
