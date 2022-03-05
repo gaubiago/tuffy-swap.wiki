@@ -12,7 +12,6 @@ Welcome to the tuffy-swaps wiki!
 ## Quick Links
 
 
-
 # Info
 Docker Hub -> https://hub.docker.com/
 
