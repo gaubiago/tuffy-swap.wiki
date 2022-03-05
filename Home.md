@@ -1,4 +1,7 @@
 Welcome to the tuffy-swaps wiki!
+# Quick Links
+
+* [[Daily Standups]]
 
 # System Pages
 * [[Paging System]]
@@ -10,9 +13,7 @@ Welcome to the tuffy-swaps wiki!
 
 # Onboarding
 
-# Quick Links
 
-* [[Daily Standups]]
 
 # Info
 Docker Hub -> https://hub.docker.com/
