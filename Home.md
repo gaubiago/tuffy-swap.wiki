@@ -3,6 +3,7 @@ Welcome to the tuffy-swaps wiki!
 * [[Daily Standups]]
 * [[Github Guide]]
 * [[Architecture]]
+* [[Risk]]
 
 # System Pages
 * [[Paging System]]
